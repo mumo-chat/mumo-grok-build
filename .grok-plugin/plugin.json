@@ -1,0 +1,22 @@
+{
+  "name": "mumo",
+  "version": "0.14.0",
+  "description": "Deliberate with Claude, GPT, Gemini, DeepSeek and more in Grok Build. Run a panel where each model answers in full and reacts to the others' claims, or ask one model for a second opinion.",
+  "author": {
+    "name": "mumo",
+    "email": "support@mumo.chat",
+    "url": "https://mumo.chat"
+  },
+  "homepage": "https://mumo.chat/install/grok-build",
+  "repository": "https://github.com/mumo-chat/mumo-grok-build",
+  "license": "MIT",
+  "keywords": [
+    "mumo",
+    "mumo panel",
+    "mumo deliberation"
+  ],
+  "skills": [
+    "./skills/mumo/"
+  ],
+  "mcpServers": "./.mcp.json"
+}

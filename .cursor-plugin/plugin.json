@@ -1,16 +1,16 @@
 {
   "name": "mumo",
   "displayName": "mumo",
-  "version": "0.13.2",
-  "description": "Deliberate with Claude, GPT, Gemini, DeepSeek and more in Cursor. Run a panel where each model answers in full and reacts to the others' claims, or ask one model for a second opinion.",
+  "version": "0.14.0",
+  "description": "Deliberate with Claude, GPT, Gemini, DeepSeek and more in Grok Build. Run a panel where each model answers in full and reacts to the others' claims, or ask one model for a second opinion.",
   "logo": "assets/logo.png",
   "author": {
     "name": "mumo",
     "email": "support@mumo.chat",
     "url": "https://mumo.chat"
   },
-  "homepage": "https://mumo.chat/install/cursor",
-  "repository": "https://github.com/mumo-chat/mumo-cursor",
+  "homepage": "https://mumo.chat/install/grok-build",
+  "repository": "https://github.com/mumo-chat/mumo-grok-build",
   "license": "MIT",
   "keywords": [
     "mcp",

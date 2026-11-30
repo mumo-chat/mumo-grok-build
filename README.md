@@ -1,22 +1,22 @@
-# mumo — Cursor plugin
+# mumo — Grok Build plugin
 
-**Deliberate with Claude, GPT, Gemini, DeepSeek and more in Cursor. Run a panel where each model answers in full and reacts to the others' claims, or ask one model for a second opinion.**
+**Deliberate with Claude, GPT, Gemini, DeepSeek and more in Grok Build. Run a panel where each model answers in full and reacts to the others' claims, or ask one model for a second opinion.**
 
 Claude, GPT, Gemini, Grok, DeepSeek, Kimi, and more, in parallel. Each model answers in full and then reacts to the others' claims in its own words — typed cross-model reactions, not a merged verdict — for architecture, plan review, pricing, and strategy calls worth checking across labs.
 
-Works in Cursor 2.5+.
+Grok Build was formerly Cursor; this is the same plugin under the app's new name. The app kept Cursor's install link and its `~/.cursor` folders, so those names still appear below.
 
 ---
 
-![Cursor agent invokes the mumo panel via MCP](https://github.com/mumo-chat/mumo-cursor/raw/main/assets/screenshot-cursor-invocation.png)
+![Grok Build agent invokes the mumo panel via MCP](https://github.com/mumo-chat/mumo-grok-build/raw/main/assets/screenshot-cursor-invocation.png)
 
-*Invoke mumo from Cursor's agent chat — the agent routes through MCP, convenes the panel, and returns the models' synthesis inside Cursor.*
+*Invoke mumo from Grok Build's agent chat — the agent routes through MCP, convenes the panel, and returns the models' synthesis inside Grok Build.*
 
-![The models' reactions in mumo — what every model agreed on, challenged, or flagged for deeper exploration](https://github.com/mumo-chat/mumo-cursor/raw/main/assets/screenshot-claim-map.png)
+![The models' reactions in mumo — what every model agreed on, challenged, or flagged for deeper exploration](https://github.com/mumo-chat/mumo-grok-build/raw/main/assets/screenshot-claim-map.png)
 
 *The models' reactions at [mumo.chat](https://mumo.chat) — each contested statement plus every model's reaction (keep, challenge, explore, core, shift). Not a consensus answer; the structure underneath it.*
 
-![A multi-round mumo session carrying context forward across rounds](https://github.com/mumo-chat/mumo-cursor/raw/main/assets/screenshot-rounds.png)
+![A multi-round mumo session carrying context forward across rounds](https://github.com/mumo-chat/mumo-grok-build/raw/main/assets/screenshot-rounds.png)
 
 *Context carries forward automatically — add follow-up rounds until you have what you need, without re-pasting anything.*
 
@@ -24,28 +24,28 @@ Works in Cursor 2.5+.
 
 ## What's in the box
 
-- **MCP server** — `mcp.json` points Cursor at `https://mumo.chat/api/mcp/oauth`, connected with a browser sign-in. Tools: `create_deliberation`, `ask_a_model`, `wait_for_round`, `append_round`, `get_session`, `share_session`, `list_sessions`, `list_models`, `get_credit`.
+- **MCP server** — `mcp.json` points Grok Build at `https://mumo.chat/api/mcp/oauth`, connected with a browser sign-in. Tools: `create_deliberation`, `ask_a_model`, `wait_for_round`, `append_round`, `get_session`, `share_session`, `list_sessions`, `list_models`, `get_credit`.
 - **Auto-triggering skill** — `skills/mumo/SKILL.md` tells the agent *when* to reach for the panel (architecture tradeoffs, plan reviews, contested decisions)
-- **Cursor rule** — `rules/mumo.mdc` reinforces routing on contested decisions
+- **Grok Build rule** — `rules/mumo.mdc` reinforces routing on contested decisions
 
 ## Install
 
-**1. Install the plugin.** In Cursor, open **Customize**, click **+ Add** and choose **From GitHub Repository**. Enter `https://github.com/mumo-chat/mumo-cursor`. Cursor lists the repository as its own marketplace with one plugin, `mumo`. Open it and click **Add to Cursor**. The plugin page shows one MCP server, one skill and one rule.
+**1. Install the plugin.** In Grok Build, open **Customize**, click **+ Add** and choose **From GitHub Repository**. Enter `https://github.com/mumo-chat/mumo-grok-build`. Grok Build lists the repository as its own marketplace with one plugin, `mumo`. Open it and click the add button at the top right. The plugin page shows one MCP server, one skill and one rule.
 
-Prefer a terminal? Clone it into Cursor's local plugins folder and reload:
+Prefer a terminal? Clone it into Grok Build's local plugins folder and reload:
 
 ```bash
-git clone https://github.com/mumo-chat/mumo-cursor ~/.cursor/plugins/local/mumo
-# then in Cursor: Command Palette → "Developer: Reload Window"
+git clone https://github.com/mumo-chat/mumo-grok-build ~/.cursor/plugins/local/mumo
+# then in Grok Build: Command Palette → "Developer: Reload Window"
 ```
 
-**2. Sign in.** Under **Customize → MCPs**, the `mumo` server reads **Needs Authentication**. Click **Authenticate**. Your browser opens to **Connect your mumo account**. Sign in to mumo if asked (or create an account; every account gets free credit each month), click **Continue**, then **Allow access**. The pages list `www.cursor.com` and an address on this computer (`localhost`) as where you are sent next: that is Cursor waiting for the sign-in to finish. Accept the browser's **Open Cursor?** prompt. The `mumo` server then shows green with its tools enabled.
+**2. Sign in.** Under **Customize → MCPs**, the `mumo` server reads **Needs Authentication**. Click **Authenticate**. Your browser opens to **Connect your mumo account**. Sign in to mumo if asked (or create an account; every account gets free credit each month), click **Continue**, then **Allow access**. The pages list `www.cursor.com` and an address on this computer (`localhost`) as where you are sent next: that is Grok Build, which still signs in through its Cursor address, waiting for the sign-in to finish. Accept the browser's prompt to open the app. The `mumo` server then shows green with its tools enabled.
 
 To disconnect later, remove the connection under **Settings → API Keys → Connected apps** at [mumo.chat/settings/api-keys](https://mumo.chat/settings/api-keys).
 
 ### Only want the server?
 
-To add the mumo tools without the skill and rule, click **Add to Cursor** at [mumo.chat/install/cursor](https://mumo.chat/install/cursor), or merge this entry into `~/.cursor/mcp.json` by hand, then sign in as above. Skip this if you installed the plugin.
+To add the mumo tools without the skill and rule, click **Add to Grok Build** at [mumo.chat/install/grok-build](https://mumo.chat/install/grok-build), or merge this entry into `~/.cursor/mcp.json` by hand, then sign in as above. Skip this if you installed the plugin.
 
 ```json
 {
@@ -57,7 +57,7 @@ To add the mumo tools without the skill and rule, click **Add to Cursor** at [mu
 
 ### Using an API key instead
 
-For Cursor's command-line agent or an unattended run, without the plugin: create a key at [Settings → API Keys](https://mumo.chat/settings/api-keys) (keys start with `mmo_live_`) and paste it into the key section of [mumo.chat/install/cursor](https://mumo.chat/install/cursor). It builds an install link for the key server:
+For Grok Build's command-line agent or an unattended run, without the plugin: create a key at [Settings → API Keys](https://mumo.chat/settings/api-keys) (keys start with `mmo_live_`) and paste it into the key section of [mumo.chat/install/grok-build](https://mumo.chat/install/grok-build). It builds an install link for the key server:
 
 ```json
 {
@@ -74,11 +74,11 @@ For Cursor's command-line agent or an unattended run, without the plugin: create
 
 Keys are revocable any time from the dashboard; never commit a file that holds a live key.
 
-Full walkthrough: [mumo.chat/install/cursor](https://mumo.chat/install/cursor).
+Full walkthrough: [mumo.chat/install/grok-build](https://mumo.chat/install/grok-build).
 
 ## Using the panel
 
-**Name `mumo` explicitly in your prompt.** The plugin ships a Cursor rule + an auto-triggering skill that keep the panel available to the agent on every conversation, but Cursor's rule system treats both as soft priors. Two things go wrong without explicit naming:
+**Name `mumo` explicitly in your prompt.** The plugin ships a Grok Build rule + an auto-triggering skill that keep the panel available to the agent on every conversation, but Grok Build's rule system treats both as soft priors. Two things go wrong without explicit naming:
 
 1. The agent may answer directly rather than route to mumo at all.
 2. Even when it does route out, vague phrasings like "ask a panel" or "what do different models think" may resolve to a generic response or a different tool — not this MCP server.
@@ -98,15 +98,15 @@ For the agent's decision criteria (what should go through mumo vs. what shouldn'
 
 The first round returns each model's response plus the models' reactions to each other's claims, showing where the panel agrees and where it splits. You can stop there, or `append_round` with your own typed reactions (KEEP / EXPLORE / CHALLENGE / CORE / SHIFT) to steer further.
 
-See [mumo.chat/install/cursor](https://mumo.chat/install/cursor) for the install guide and [mumo.chat/docs/mcp](https://mumo.chat/docs/mcp) for the tool reference. The canonical trigger language lives in [`skills/mumo/SKILL.md`](skills/mumo/SKILL.md).
+See [mumo.chat/install/grok-build](https://mumo.chat/install/grok-build) for the install guide and [mumo.chat/docs/mcp](https://mumo.chat/docs/mcp) for the tool reference. The canonical trigger language lives in [`skills/mumo/SKILL.md`](skills/mumo/SKILL.md).
 
 ## Links
 
 - Product — https://mumo.chat
-- Install guide — https://mumo.chat/install/cursor
+- Install guide — https://mumo.chat/install/grok-build
 - MCP reference — https://mumo.chat/docs/mcp
 - REST API — https://mumo.chat/docs/api
-- Issues — https://github.com/mumo-chat/mumo-cursor/issues
+- Issues — https://github.com/mumo-chat/mumo-grok-build/issues
 
 ## License
 

@@ -17,4 +17,4 @@ Skip for factual lookups, syntax, routine refactoring, code-gen from a clear spe
 
 When the user names one model or lab ("ask GPT", "what would Gemini say"), call `ask_a_model` instead of a panel.
 
-When firing: pass `application: "Cursor"` to `create_deliberation` or `ask_a_model`. Full workflow in `skills/mumo/SKILL.md`.
+When firing: pass `application: "Grok Build"` to `create_deliberation` or `ask_a_model`. Full workflow in `skills/mumo/SKILL.md`.

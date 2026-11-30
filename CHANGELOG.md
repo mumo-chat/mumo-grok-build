@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.14.0 — 2026-11-30
+
+Cursor is now Grok Build, and so is this plugin.
+
+- The plugin, its listing text and its guide now say Grok Build. The guide moved to mumo.chat/install/grok-build; the old address redirects.
+- This repository is now `mumo-chat/mumo-grok-build`. GitHub redirects the old address, so an existing install keeps working.
+- Nothing about installing changed: the app kept Cursor's install link and its `~/.cursor` folders, and the steps are the same.
+- The skill and rule now cover asking a single model (`ask_a_model`) as well as running a panel, and tell the agent which to choose.
+- Sessions started from the plugin are labelled Grok Build.
+- Added `.grok-plugin/plugin.json` and `.mcp.json`, the layout the Grok Build plugin catalog reads. They describe the same server, skill and sign-in.
+
 ## 0.13.2 — 2026-11-24
 
 Skill notes for mumo MCP server 1.6.0.

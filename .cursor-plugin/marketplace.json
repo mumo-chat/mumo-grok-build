@@ -5,15 +5,15 @@
     "email": "support@mumo.chat"
   },
   "metadata": {
-    "description": "Deliberate with Claude, GPT, Gemini, DeepSeek and more in Cursor. Run a panel where each model answers in full and reacts to the others' claims, or ask one model for a second opinion."
+    "description": "Deliberate with Claude, GPT, Gemini, DeepSeek and more in Grok Build. Run a panel where each model answers in full and reacts to the others' claims, or ask one model for a second opinion."
   },
   "plugins": [
     {
       "name": "mumo",
       "source": "./",
-      "description": "Deliberate with Claude, GPT, Gemini, DeepSeek and more in Cursor. Run a panel where each model answers in full and reacts to the others' claims, or ask one model for a second opinion.",
-      "homepage": "https://mumo.chat/install/cursor",
-      "repository": "https://github.com/mumo-chat/mumo-cursor",
+      "description": "Deliberate with Claude, GPT, Gemini, DeepSeek and more in Grok Build. Run a panel where each model answers in full and reacts to the others' claims, or ask one model for a second opinion.",
+      "homepage": "https://mumo.chat/install/grok-build",
+      "repository": "https://github.com/mumo-chat/mumo-grok-build",
       "license": "MIT"
     }
   ]

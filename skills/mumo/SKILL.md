@@ -11,7 +11,7 @@ mumo brings in models from other labs (Claude, GPT, Gemini, Grok, Kimi, and more
 
 The mumo MCP server is bundled with this plugin (`mcp.json` at the plugin root). It uses HTTP transport against `https://mumo.chat/api/mcp/oauth` and connects with a browser sign-in; no API key is required.
 
-If the server is not signed in or tools return auth errors, ask the user to open Customize → MCPs in Cursor, click **Authenticate** on the `mumo` server, and allow access in the browser, then stop. Full setup: https://mumo.chat/install/cursor
+If the server is not signed in or tools return auth errors, ask the user to open Customize → MCPs in Grok Build (formerly Cursor), click **Authenticate** on the `mumo` server, and allow access in the browser, then stop. Full setup: https://mumo.chat/install/grok-build
 
 ## When to use
 
@@ -41,7 +41,7 @@ These are defaults. If the user prefers more autonomy (e.g., "don't ask before a
 
 ## Basic loop
 
-1. Call `create_deliberation` with the user's problem. Set `application` to `"Cursor"`. Set `moderator_name` to your own model identity (e.g., "Claude Opus 4.6", "GPT-5.5", or "Gemini 3.1 Pro") for audit clarity — not the user's name; their identity is already on the session. Leave `takeaway` off unless the user asks for one — see [Takeaway](#takeaway-opt-in).
+1. Call `create_deliberation` with the user's problem. Set `application` to `"Grok Build"`. Set `moderator_name` to your own model identity (e.g., "Claude Opus 4.6", "GPT-5.5", or "Gemini 3.1 Pro") for audit clarity — not the user's name; their identity is already on the session. Leave `takeaway` off unless the user asks for one — see [Takeaway](#takeaway-opt-in).
 2. **Verify the response contains a `session_id`, and keep that exact returned ID for every downstream call.** UUID shape is a sanity check; identity continuity is the real check. If it is missing, malformed, or inconsistent with `list_sessions`, recover via [Verifying the call actually fired](#verifying-the-call-actually-fired) before proceeding.
 3. Call `wait_for_round` with the `session_id` and `round_id` from the acknowledgement. (`session_id` alone resolves to the latest round, which is what you want when recovering a session.) **Long waits are normal** — frontier-model panels typically take 15–120s, and 60+ seconds isn't a failure signal. Tell the user upfront ("running a panel — expect ~30–60s") so the wait doesn't feel broken. If your client can run a subagent, hand this wait to one: see [Hand the wait to a subagent](#hand-the-wait-to-a-subagent).
 4. Branch on the `Action:` line, the second line of the result, rather than on the prose below it. Its five values tell you exactly what to do:
@@ -240,7 +240,7 @@ Omit `models` and mumo selects the panel. If the user names a lab or family ("as
 
 - MCP docs: https://mumo.chat/docs/mcp
 - REST API: https://mumo.chat/docs/api
-- Install guide: https://mumo.chat/install/cursor
+- Install guide: https://mumo.chat/install/grok-build
 - Reading reactions: `references/reading-reactions.md`
 - Takeaway mechanics: `references/takeaway.md`
 - Writing reactions: `references/writing-reactions.md`
