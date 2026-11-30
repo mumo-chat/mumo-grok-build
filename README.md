@@ -30,7 +30,7 @@ Grok Build was formerly Cursor; this is the same plugin under the app's new name
 
 ## Install
 
-**1. Install the plugin.** In Grok Build, open **Customize**, click **+ Add** and choose **From GitHub Repository**. Enter `https://github.com/mumo-chat/mumo-grok-build`. Grok Build lists the repository as its own marketplace with one plugin, `mumo`. Click **Add** on that listing. The plugin page then shows one MCP server, one skill and one rule.
+**1. Install the plugin.** In Grok Build, open **Customize**, click **+ Add** and choose **From GitHub Repository**. Enter `https://github.com/mumo-chat/mumo-grok-build`. Grok Build lists the repository as its own marketplace with one plugin, `mumo`. Click **Add** on that listing (the plugin's own page still labels the button **Add to Cursor**), then confirm with **Add Plugin**. The plugin page then shows one MCP server, one skill and one rule.
 
 Prefer a terminal? Clone it into Grok Build's local plugins folder and reload:
 
