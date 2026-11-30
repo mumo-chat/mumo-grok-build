@@ -62,22 +62,16 @@ To add the mumo tools without the skill and rule, click **Add to Grok Build** at
 
 ### Using an API key instead
 
-For Grok Build's command-line agent or an unattended run, without the plugin: create a key at [Settings → API Keys](https://mumo.chat/settings/api-keys) (keys start with `mmo_live_`) and paste it into the key section of [mumo.chat/install/grok-build](https://mumo.chat/install/grok-build). It builds an install link for the key server:
+The plugin does not use an API key. For an unattended run or a machine with no browser, without the plugin, follow the key section of [mumo.chat/install/grok-build](https://mumo.chat/install/grok-build).
 
-```json
-{
-  "mcpServers": {
-    "mumo": {
-      "url": "https://mumo.chat/api/mcp",
-      "headers": {
-        "Authorization": "Bearer mmo_live_YOUR_KEY_HERE"
-      }
-    }
-  }
-}
-```
+## Endpoints, sign-in and data use
 
-Keys are revocable any time from the dashboard; never commit a file that holds a live key.
+- **Endpoint.** The plugin connects to one server: `https://mumo.chat/api/mcp/oauth`. It contacts nothing else.
+- **Sign-in.** A browser sign-in (OAuth) to your mumo account. The plugin ships no secret and asks for none; no key or token is stored in this repository or in the plugin's files.
+- **What is sent.** Your prompt, and any reference text the agent attaches, go to mumo and on to the models seated for that round.
+- **Data use.** Sessions created or continued through the API or MCP are not used for Platform Improvement or Dataset Contribution. Those two choices apply only to sessions started in mumo's web app.
+- **Availability.** mumo is available in the United States and Canada, excluding Quebec.
+- **Policies.** [Privacy Policy](https://mumo.chat/legal/privacy) · [Terms of Service](https://mumo.chat/legal/terms)
 
 Full walkthrough: [mumo.chat/install/grok-build](https://mumo.chat/install/grok-build).
 

@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.14.1 — 2026-11-30
+
+Setup help that matches the app and the CLI as they are now.
+
+- The skill tells the agent how to get you signed in from either place: **Sign In** on the `mumo` server in the app's Customize search, or the **MCP Servers** tab of `/plugins` in the CLI.
+- If mumo is not available where you are connecting from, the agent now says so and stops, instead of retrying.
+- The README's install steps cover the app and the CLI separately, and the example prompts are new.
+- The README states what the plugin connects to, how it signs in, and how sessions from it are used.
+
 ## 0.14.0 — 2026-11-30
 
 Cursor is now Grok Build, and so is this plugin.
