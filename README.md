@@ -39,7 +39,7 @@ git clone https://github.com/mumo-chat/mumo-grok-build ~/.cursor/plugins/local/m
 # then in Grok Build: Command Palette → "Developer: Reload Window"
 ```
 
-**2. Sign in.** Under **Customize → MCPs**, the `mumo` server reads **Needs Authentication**. Click **Authenticate**. Your browser opens to **Connect your mumo account**. Sign in to mumo if asked (or create an account; every account gets free credit each month), click **Continue**, then **Allow access**. The pages list `www.cursor.com` and an address on this computer (`localhost`) as where you are sent next: that is Grok Build, which still signs in through its Cursor address, waiting for the sign-in to finish. Accept the browser's prompt to open the app. The `mumo` server then shows green with its tools enabled.
+**2. Sign in.** Under **Customize → MCPs**, the `mumo` server reads **Needs Authentication**. Click **Authenticate**. Your browser opens to **Connect your mumo account**. Sign in to mumo if asked (or create an account; every account gets free credit each month), click **Continue**, then **Allow access**. That screen still calls the app Cursor, and these pages name `www.cursor.com` or an address on this computer (`localhost`) as where you are sent next: both are Grok Build, which still signs in under its old name, waiting for the sign-in to finish. When your browser asks **Open Grok Build?**, accept. The `mumo` server then shows green with its tools enabled.
 
 To disconnect later, remove the connection under **Settings → API Keys → Connected apps** at [mumo.chat/settings/api-keys](https://mumo.chat/settings/api-keys).
 
