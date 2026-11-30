@@ -30,16 +30,21 @@ Grok Build was formerly Cursor; this is the same plugin under the app's new name
 
 ## Install
 
-**1. Install the plugin.** In Grok Build, open **Customize**, click **+ Add** and choose **From GitHub Repository**. Enter `https://github.com/mumo-chat/mumo-grok-build`. Grok Build lists the repository as its own marketplace with one plugin, `mumo`. Click **Add** on that listing (the plugin's own page still labels the button **Add to Cursor**), then confirm with **Add Plugin**. The plugin page then shows one MCP server, one skill and one rule.
+### In the Grok Build app
 
-Prefer a terminal? Clone it into Grok Build's local plugins folder and reload:
+**1. Install the plugin.** Open **Customize**, click **+ Add** and choose **From GitHub Repository**. Paste `https://github.com/mumo-chat/mumo-grok-build` into **Repository** and click **Import**. Then type `mumo` in the search box at the top of Customize and click **Add** on the result. The app installs the MCP server, the skill and the rule.
 
-```bash
-git clone https://github.com/mumo-chat/mumo-grok-build ~/.cursor/plugins/local/mumo
-# then in Grok Build: Command Palette → "Developer: Reload Window"
-```
+**2. Sign in.** The same search now lists the `mumo` server, marked **Needs Authentication**. Click **Sign In**; your browser opens to **Connect your mumo account**. Sign in to mumo if asked (or create an account; every account gets free credit each month), click **Continue**, then **Allow access**. When your browser asks **Open Grok Build?**, accept. The `mumo` server then shows green with its tools enabled.
 
-**2. Sign in.** Under **Customize → MCPs**, the `mumo` server reads **Needs Authentication**. Click **Authenticate**. Your browser opens to **Connect your mumo account**. Sign in to mumo if asked (or create an account; every account gets free credit each month), click **Continue**, then **Allow access**. That screen still calls the app Cursor, and these pages name `www.cursor.com` or an address on this computer (`localhost`) as where you are sent next: both are Grok Build, which still signs in under its old name, waiting for the sign-in to finish. When your browser asks **Open Grok Build?**, accept. The `mumo` server then shows green with its tools enabled.
+### In the Grok Build CLI
+
+**1. Install the plugin.** Type `/plugins`. On the **Plugins** tab, press **a**, paste `https://github.com/mumo-chat/mumo-grok-build` as the **Source** and press **Enter**. The CLI installs the MCP server and the skill.
+
+**2. Sign in.** In the same panel, press **Tab** until **MCP Servers** is selected. Move down to `mumo`, which reads **needs sign-in**, and press **i**; your browser opens to **Connect your mumo account**. Sign in to mumo if asked, click **Continue**, then **Allow access**. When the page reads **Signed in.**, go back to your terminal. The `mumo` server now reads **ready**.
+
+### About the sign-in screens
+
+The consent screen still calls the app Cursor, and the pages name `www.cursor.com` or an address on this computer (`localhost`) as where you are sent next. Both are Grok Build, which still signs in under its old name.
 
 To disconnect later, remove the connection under **Settings → API Keys → Connected apps** at [mumo.chat/settings/api-keys](https://mumo.chat/settings/api-keys).
 
@@ -94,9 +99,25 @@ For the agent's decision criteria (what should go through mumo vs. what shouldn'
 
 ### Try it first
 
-> Ask mumo: Postgres or MongoDB for our event store given 50k events/day, a Postgres-experienced team, and a 3-month runway? What would we regret 6 months in?
+> Use mumo to ask Claude and GPT: Postgres or MongoDB for a new SaaS app? Show me where they agree and disagree, then give me your recommendation.
 
-The first round returns each model's response plus the models' reactions to each other's claims, showing where the panel agrees and where it splits. You can stop there, or `append_round` with your own typed reactions (KEEP / EXPLORE / CHALLENGE / CORE / SHIFT) to steer further.
+That runs a two-model round: Claude and GPT each answer in full, then react to the other's claims, and Grok Build tells you where they agree and disagree. A result coming back also confirms your sign-in worked. It uses a little of your free monthly credit. To see which models your plan includes first, ask mumo to list available models; that call is free.
+
+### Use it on your own work
+
+With a project open, let Grok Build pick the question:
+
+> Pick one open decision in this project and use mumo to get Claude and GPT's take on it. Tell me which decision you picked, where they agree and disagree, and what you would do.
+
+Or put its own read of your project in front of two other models:
+
+> Summarize what we're building and the biggest architectural risk you see, then use mumo to have Claude and GPT challenge your take.
+
+For a quick second opinion from one model:
+
+> Ask mumo what GPT thinks of this plan.
+
+You can stop after the first round, or `append_round` with your own typed reactions (KEEP / EXPLORE / CHALLENGE / CORE / SHIFT) to steer further.
 
 See [mumo.chat/install/grok-build](https://mumo.chat/install/grok-build) for the install guide and [mumo.chat/docs/mcp](https://mumo.chat/docs/mcp) for the tool reference. The canonical trigger language lives in [`skills/mumo/SKILL.md`](skills/mumo/SKILL.md).
 
