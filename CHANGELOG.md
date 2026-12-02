@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.15.0 — 2026-12-02
+
+The agent reads each round itself.
+
+- The skill no longer tells the agent to hand the wait for a round to a subagent. The agent you are working with calls `wait_for_round` and reads the round: the models' reactions first, then the answers where they matter.
+- The skill no longer says a round's web link opens on its reactions. The link opens a panel round on its Takeaway card.
+
 ## 0.14.1 — 2026-11-30
 
 Setup help that matches the app and the CLI as they are now.
