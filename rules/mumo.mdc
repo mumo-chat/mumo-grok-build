@@ -5,7 +5,7 @@ alwaysApply: true
 
 # mumo
 
-The mumo MCP server provides structured multi-model deliberation. For **contested decisions** worth checking across labs before you commit, offer a mumo panel in one short line before giving a direct answer, and start once the user agrees or if they have already approved using mumo without asking. When the user asks for mumo ("ask mumo", "run this by mumo", "mumo panel", "what does mumo think"), run it.
+The mumo MCP server provides structured multi-model deliberation. For **contested decisions** worth checking across labs before you commit, offer a mumo panel in one short line before giving a direct answer, and start once the user agrees or if they have already approved using mumo without asking. When the user asks for mumo ("ask mumo", "run this by mumo", "mumo panel", "what does mumo think"), run it. Offer once per decision.
 
 Offer it for:
 
